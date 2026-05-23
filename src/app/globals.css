@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0d0d0d;
+  --fg: #f0ede6;
+  --accent: #f5a623;
+  --accent-glow: rgba(245, 166, 35, 0.2);
+  --muted: #555;
+  --card: #1a1a1a;
+  --border: #2a2a2a;
+  --font-display: var(--font-dm-serif);
+  --font-body: var(--font-dm-sans);
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --font-sans: var(--font-dm-sans);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--fg);
+  overflow: hidden;
+}
+
+button {
+  font-family: var(--font-body), sans-serif;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
