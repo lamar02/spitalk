@@ -11,7 +11,7 @@ import {
 import { TOPICS } from "@/data/topics";
 
 const ITEM_H = 110; // px — height per slot item
-const REPEATS = 5;
+const REPEATS = 3;
 const ALL = Array.from({ length: REPEATS }, () => [...TOPICS]).flat();
 
 interface Props {
@@ -75,8 +75,8 @@ export default function SpinWheel({ onSpinEnd }: Props) {
 
   useEffect(() => {
     const idx = Math.floor(Math.random() * TOPICS.length);
-    // Land on 3rd repetition → 3 full passes before stopping
-    const targetItemIndex = TOPICS.length * 3 + idx;
+    // Land on 2nd repetition (index within bounds of REPEATS=3 list)
+    const targetItemIndex = TOPICS.length * 2 + idx;
 
     // Start: item 0 centered in viewport
     const initY = window.innerHeight / 2 - ITEM_H / 2;
